@@ -2,6 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/moraclem/u-neon-autonomous-friday-force-push-excuses-f092e6a0/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/moraclem/u-neon-autonomous-friday-force-push-excuses-f092e6a0/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
 Bounty: https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0
 
